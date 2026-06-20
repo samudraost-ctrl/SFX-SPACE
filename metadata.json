@@ -1,0 +1,6 @@
+{
+  "name": "SFx SPACE",
+  "description": "An interactive high-fidelity 14-screen prototype of the SFx SPACE trading community app, with seamless screen navigation, simulated interactive state flow, chat features, and owner dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
